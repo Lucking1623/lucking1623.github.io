@@ -74,7 +74,10 @@ body {
 .nav-menu {
     list-style: none;
     display: flex;
+    margin-left: 10vw;
+    width: 46px;
     gap: 24px;
+    align-items: center;
 }
 
 .nav-menu a {
