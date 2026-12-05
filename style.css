@@ -20,67 +20,57 @@
 }
 
 body {
-    background-color: #e6f2e8; /* 少し落ち着いたやわらかい緑 */
-    background-image:
+  background-color: #e6f2e8;
+  background-image:
     radial-gradient(circle at 12% 18%, rgba(255, 255, 255, 0.35) 0 42px, transparent 43px),
     radial-gradient(circle at 78% 14%, rgba(123, 198, 130, 0.18) 0 68px, transparent 69px),
     radial-gradient(circle at 34% 68%, rgba(255, 255, 255, 0.25) 0 28px, transparent 29px),
     radial-gradient(circle at 86% 62%, rgba(123, 198, 130, 0.15) 0 90px, transparent 91px),
     radial-gradient(circle at 56% 36%, rgba(255, 255, 255, 0.2) 0 18px, transparent 19px);
-    background-attachment: fixed;
-    color: #223026;
-    margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans JP", sans-serif;
-    line-height: 1.7;
-    min-height: 100vh;
+  background-attachment: fixed;
+  color: #223026;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans JP", sans-serif;
+  line-height: 1.7;
+  min-height: 100vh;
 }
 
-/* ナビバー */
-.nav-wrap {
-    max-width: 860px;
-    margin: 20px auto 0;
-    padding: 0 20px;
-    display: flex;
-    align-items: center;
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  width: 100%;
+  height: 100px;
 }
 
-.nav-bulge {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 12px 26px;
-    border-radius: 999px;
-    background-color: #ffffff;
-    border: 2px solid var(--forget-me-not);
-    color: #223026;
-    font-weight: 800;
-    text-decoration: none;
-    position: relative;
-    z-index: 2;
+.nav-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: #ffffff;
+  filter: drop-shadow(0 2px 6px rgba(34, 48, 38, 0.06));
+  z-index: -1;
 }
 
-.nav-strip {
-    flex: 1;
-    margin-left: -10px;
-    padding: 6px 20px 6px 24px;
-    border-top: 2px solid var(--forget-me-not);
-    border-bottom: 2px solid var(--forget-me-not);
-    border-right: 2px solid var(--forget-me-not);
-    border-radius: 0 999px 999px 0;
-    background-color: rgba(255, 255, 255, 0.75);
-    display: flex;
-    justify-content: flex-end;
-    gap: 20px;
+.nav-content {
+  display: flex;
+  align-items: flex-start;
+  height: 100%;
 }
 
-.nav-strip a {
-    color: #223026;
-    font-size: 0.88rem;
-    font-weight: 700;
-    text-decoration: none;
+.brand {
+  width: 24%;
+  min-width: 160px;
+  height: 92px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.7rem;
+  font-weight: 800;
+  color: #223026;
+  text-decoration: none;
 }
 
-/*
 .nav-menu {
     list-style: none;
     display: flex;
@@ -98,7 +88,6 @@ body {
 .nav-menu a:hover {
     color: var(--clover-green);
 }
-*/
 
 /* メイン領域 */
 .page {
