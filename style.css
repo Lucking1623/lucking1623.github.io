@@ -1,0 +1,146 @@
+:root {
+    /* テーマカラーの設定 */
+    --forget-me-not: #7cc0eb;
+    --forget-me-not-soft: #e6f4fc;
+    --clover-green: #6bc473; 
+    --clover-soft: #e5f6e7;
+
+    /* ベースカラーの設定 */
+    --bg-base: #f8fdfd;
+    --surface: #ffffff;
+    --text-main: #23303d;
+    --text-sub: #5b6b7c;
+    --border: #dce7f0;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-base);
+    background-image:
+        radial-gradient(var(--forget-me-not) 1.5px, transparent 1.5px),
+        radial-gradient(var(--clover-green) 1.5px, transparent 1.5px);
+    background-size: 36px 36px;
+    background-position: 0 0, 18px 18px;
+    background-attachment: fixed;
+
+    color: var(--text-main);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    line-height: 1.7;
+    min-height: 100vh;
+}
+
+/* ナビバー */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+}
+
+.nav-inner {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: var(--text-main);
+    text-decoration: none;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 24px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: var(--text-sub);
+    font-weight: 700;
+    font-size: 0.92rem;
+    transition: color 0.2s ease;
+}
+
+.nav-menu a:hover {
+    color: var(--clover-green);
+}
+
+/* メイン領域 */
+.page {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 48px 24px;
+}
+
+/* ヒーロー */
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.icon-wrap {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    padding: 5px;
+    background: linear-gradient(135deg, var(--forget-me-not), var(--clover-green));
+    flex-shrink: 0;
+}
+
+.icon-img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    background-color: var(--surface);
+}
+
+.hero-body {
+    flex: 1;
+}
+
+.user-id {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--forget-me-not);
+}
+
+.user-name {
+    font-size: 2.2rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+/* 説明の背景 */
+.intro-box {
+    background: var(--surface);
+    border: 2px solid var(--border);
+    border-radius: 16px;
+    padding: 14px 18px;
+    font-size: 0.95rem;
+    color: var(--text-main);
+    box-shadow: 4px 4px 0 var(--forget-me-not-soft);
+}
+
+/* スマホ用の設定 */
+@media (max-width: 640px) {
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
