@@ -127,7 +127,7 @@ body {
         height: 2px;
         background-color: #223026;
         border-radius: 2px;
-        transition: transform 0.3 ease, opacity 0.3s ease;
+        transition: transform 0.3s ease, opacity 0.3s ease;
     }
 
     .hamburger-menu.is-open span:nth-child(1) {
