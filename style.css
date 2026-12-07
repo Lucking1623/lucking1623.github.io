@@ -196,13 +196,14 @@ body {
 .page {
     max-width: 860px;
     margin: 0 auto;
-    padding: 48px 24px;
+    padding: 48px 0;
 }
 
 /* ヒーロー */
 .hero {
     display: flex;
     align-items: center;
+    margin: 0 24px;
     gap: 32px;
 }
 
