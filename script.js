@@ -1,6 +1,6 @@
-const hamburger = document.querySelector("hamburger-menu")
+const hamburger = document.querySelector(".hamburger-menu")
 const navMenu = document.querySelector(".nav-menu")
-const navLinks = document.querySelector(".nav-menu a")
+const navLinks = document.querySelectorAll(".nav-menu a")
 
 hamburger.addEventListener("click", () => {
   hamburger.classList.toggle("is-open")
