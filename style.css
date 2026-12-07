@@ -75,7 +75,7 @@ body {
     list-style: none;
     display: flex;
     margin-left: 10vw;
-    width: 46px;
+    height: 46px;
     gap: 24px;
     align-items: center;
 }
