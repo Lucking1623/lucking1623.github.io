@@ -19,6 +19,10 @@
     padding: 0;
 }
 
+html, body {
+    overflow-x: clip;
+}
+
 body {
   background-color: #e6f2e8;
   background-image:
