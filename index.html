@@ -9,16 +9,22 @@
     <body>
         <!-- ナビゲーションバー -->
         <header class="navbar">
-            <svg class="nav-bg" viewBox="0 0 1200 100" preserveAspectRatio="none" aria-hidden="true">
-                <path d="M 0,0 L 1200,0 L 1200,46 L 340,46 C 280,46 270,94 210,94 L 0,94 Z" />
-            </svg>
             <nav class="nav-content" aria-label="メインナビゲーション">
-                <a href="#" class="brand">Luck</a>
-                <ul class="nav-menu">
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#works">Works</a></li>
-                    <li><a href="#links">Links</a></li>
-                </ul>
+                <div class="nav-right">
+                    <a href="#" class="brand">Luck</a>
+                </div>
+                
+                <svg class="nav-curve" viewBox="0 0 130 100" preserveAspectRatio="none" aria-hidden="true">
+                    <path d="M 0,0 L 130,0 L 130,46 C 70,46 60,94 0,94 Z" />
+                </svg>
+                
+                <div class="nav-left">
+                    <ul class="nav-menu">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#works">Works</a></li>
+                        <li><a href="#links">Links</a></li>
+                    </ul>
+                </div>
             </nav>
         </header>
 
