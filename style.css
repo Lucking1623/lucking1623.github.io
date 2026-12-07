@@ -148,7 +148,8 @@ body {
         height: 100vh;
         background-color: #ffffff;
         flex-direction: column;
-        justify-content: center;
+        justify-content: flex-start;
+        padding-top: 80px;
         align-items: center;
         gap: 32px;
         box-shadow: -4px 0 15px rgba(34, 48, 38, 0.1);
