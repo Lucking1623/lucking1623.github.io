@@ -253,12 +253,12 @@ section.links {
     padding: 0 24px;
 }
 
-.works.section-head {
+.works .section-head {
     background-color: #ffffff;
     margin: 0;
 }
 
-.links.section-head {
+.links .section-head {
     background-color: var(--forget-me-not-soft);
     margin: 0;
 }
