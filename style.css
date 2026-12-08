@@ -251,27 +251,28 @@ section.links {
     margin-left: -1px;
 }
 
-.contens {
+.contents {
     width: 100%;
     min-height: 50vh;
     background-color: var(--section-bg);
+    margin-top: -1px;
 }
 
 
 .container {
     max-width: 860px;
-    margin: 0 24px;
+    margin: 0 auto;
     padding: 0 24px;
 }
 
 .works {
     background-color: #ffffff;
-    margin: 0;
+    margin: -1px 0 0 0;
 }
 
 .links {
     background-color: var(--forget-me-not-soft);
-    margin: 0;
+    margin: -1px 0 0 0;
 }
 
 /* ヒーロー */
