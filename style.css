@@ -195,11 +195,11 @@ section {
     --section-bg: #ffffff;
 }
 
-section.is-works {
+section.works {
     --section-bg: var(--forget-me-not-soft);
 }
 
-section.is-links {
+section.links {
     --section-bg: var(--clover-soft);
 }
 
