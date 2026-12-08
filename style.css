@@ -196,6 +196,17 @@ body::before {
     color: var(--clover-green);
 }
 
+.logo-wrap {
+    width: clamp(220px, 32vw, 310px);
+    margin: 4px 0 12px 0;
+}
+
+.logo-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
 /* メイン領域 */
 .page {
     margin: 0 auto;
@@ -336,6 +347,16 @@ section.links {
 @media (max-width: 640px) {
     .hero {
         flex-direction: column;
-        align-items: flex-start;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .logo-wrap {
+        margin: 4px auto 12px auto;
+    }
+
+    .intro-box {
+        text-align: left;
     }
 }
