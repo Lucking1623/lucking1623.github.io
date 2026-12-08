@@ -206,7 +206,7 @@ section.links {
 .section-head {
     display: flex;
     align-items: flex-end;
-    filter: drop-shadow(0 -2px 6px rgba(34, 48, 38, 0.06));
+    filter: drop-shadow(0 -10px 6px rgba(34, 48, 38, 0.06));
 }
 
 .head-left {
@@ -251,6 +251,16 @@ section.links {
     max-width: 860px;
     margin: 0 24px;
     padding: 0 24px;
+}
+
+.works.section-head {
+    background-color: #ffffff;
+    margin: 0;
+}
+
+.links.section-head {
+    background-color: var(--forget-me-not-soft);
+    margin: 0;
 }
 
 /* ヒーロー */
