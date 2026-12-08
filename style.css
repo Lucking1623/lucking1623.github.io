@@ -191,6 +191,62 @@ body {
     padding: 48px 0;
 }
 
+section {
+    --section-bg: #ffffff;
+}
+
+section.is-works {
+    --section-bg: var(--forget-me-not-soft);
+}
+
+section.is-links {
+    --section-bg: var(--clover-soft);
+}
+
+.section-head {
+    display: flex;
+    align-items: flex-end;
+    filter: drop-shadow(0 -2px 6px rgba(34, 48, 38, 0.06));
+}
+
+.head-left {
+    background-color: var(--section-bg);
+    height: 94px;
+    min-width: 190px;
+    padding: 0 20px 0 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.head-left h2 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #223026;
+}
+
+.head-curve {
+    width: 130px;
+    height: 100px;
+    fill: var(--section-bg);
+    flex-shrink: 0;
+    margin-left: -1px;
+}
+
+.head-right {
+    flex: 1;
+    background-color: var(--section-bg);
+    height: 46px;
+    margin-left: -1px;
+}
+
+.contens {
+    width: 100%;
+    min-height: 50vh;
+    background-color: var(--section-bg);
+}
+
+
 .container {
     max-width: 860px;
     margin: 0 24px;
@@ -252,43 +308,6 @@ body {
 
 .about {
     margin-top: 48px;
-}
-
-.section-head {
-    display: flex;
-    align-items: flex-end;
-    filter: drop-shadow(0 -2px 6px rgba(34, 48, 38, 0.06));
-}
-
-.head-left {
-    background-color: #ffffff;
-    height: 94px;
-    min-width: 190px;
-    padding: 0 20px 0 30px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.head-left h2 {
-    font-size: 1.5rem;
-    font-weight: 800;
-    color: #223026;
-}
-
-.head-curve {
-    width: 130px;
-    height: 100px;
-    fill: #ffffff;
-    flex-shrink: 0;
-    margin-left: -1px;
-}
-
-.head-right {
-    flex: 1;
-    background-color: #ffffff;
-    height: 46px; /* haight → height に修正 */
-    margin-left: -1px;
 }
 
 /* スマホ用の設定 */
