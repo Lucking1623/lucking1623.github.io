@@ -343,6 +343,45 @@ section.links {
     margin-top: 48px;
 }
 
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.about-card {
+    background-color: var(--bg-base);
+    border: 2px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    transition: transform 0.2s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-3px);
+}
+
+.about-card h3 {
+    font-size: 1.15rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.about-card h3::before {
+    content: "";
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.about-card.is-blue {
+    background-color: var(--forget-me-not);
+}
+
 /* スマホ用の設定 */
 @media (max-width: 640px) {
     .hero {
