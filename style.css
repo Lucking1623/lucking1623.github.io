@@ -363,7 +363,7 @@ section.links {
 
 .about-card.is-green {
     border-color: var(--clover-green);
-    box-shadow: 4px 4px 0 var(--clover-green-soft);
+    box-shadow: 4px 4px 0 var(--clover-soft);
 }
 
 .about-card.is-blue h3::before {
@@ -380,7 +380,7 @@ section.links {
 }
 
 .about-card.is-green .tag-list li {
-    background-color: var(--clover-green-soft);
+    background-color: var(--clover-soft);
     color: var(--green-800);
 }
 
