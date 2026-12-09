@@ -267,6 +267,7 @@ section.links {
     min-height: 50vh;
     background-color: var(--section-bg);
     margin-top: -1px;
+    padding: 32px 0 64px;
 }
 
 
@@ -387,7 +388,6 @@ section.links {
 .tag-list {
     list-style: none;
     display: flex;
-    justify-content: space-evenly;
     flex-wrap: wrap;
     gap: 8px;
 }
