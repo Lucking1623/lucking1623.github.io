@@ -59,7 +59,7 @@ body::before {
 }
 
 .nav-left {
-    background-color: #ffffff;
+    background-color: var(--surface);
     height: 94px;
     padding: 0 0 0 30px;
     display: flex;
@@ -69,14 +69,14 @@ body::before {
 .nav-curve, .head-curve {
   width: 130px;
   height: 100px;
-  fill: #ffffff;
+  fill: var(--surface);
   flex-shrink: 0;
   margin-left: -1px;
 }
 
 .nav-right {
     flex: 1;
-    background-color: #ffffff;
+    background-color: var(--surface);
     height: 46px;
     display: flex;
     align-items: center;
@@ -167,7 +167,7 @@ body::before {
         right: 0;
         width: 250px;
         height: 100vh;
-        background-color: #ffffff;
+        background-color: var(--surface);
         flex-direction: column;
         justify-content: flex-start;
         padding-top: 80px;
@@ -214,7 +214,7 @@ body::before {
 }
 
 section {
-    --section-bg: #ffffff;
+    --section-bg: var(--surface);
 }
 
 section.works {
@@ -277,7 +277,7 @@ section.links {
 }
 
 .works {
-    background-color: #ffffff;
+    background-color: var(--surface);
     margin: -1px 0 0 0;
 }
 
@@ -350,80 +350,6 @@ section.links {
 }
 
 .about-card {
-    border: none;
-    border-radius: 30px;
-    padding: 28px;
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-.about-card.is-blue {
-    background-color: #eaf6fe;
-    box-shadow:
-        0 14px 28px rgba(124, 192, 235, 0.25),
-        inset -6px -6px 14px rgba(124, 192, 235, 0.45),
-        inset 6px 6px 14px rgba(255, 255, 255, 0.95);
-}
-
-.about-card.is-green {
-    background-color: #eaf6ec;
-    box-shadow:
-        0 14px 28px rgba(107, 196, 115, 0.25),
-        inset -6px -6px 14px rgba(107, 196, 115, 0.45),
-        inset 6px 6px 14px rgba(255, 255, 255, 0.95);
-}
-
-.about-card.is-blue:hover {
-    transform: translateY(-4px);
-    box-shadow:
-        0 18px 32px rgba(124, 192, 235, 0.35),
-        inset -6px -6px 14px rgba(124, 192, 235, 0.45),
-        inset 6px 6px 14px rgba(255, 255, 255, 0.95);
-}
-
-.about-card.is-green:hover {
-    transform: translateY(-4px);
-    box-shadow:
-        0 18px 32px rgba(107, 196, 115, 0.35),
-        inset -6px -6px 14px rgba(107, 196, 115, 0.45),
-        inset 6px 6px 14px rgba(255, 255, 255, 0.95);
-}
-
-.about-card.is-blue h3::before {
-    background-color: var(--forget-me-not);
-    box-shadow: inset -2px -2px 4px rgba(0, 0, 0, 0.15), inset 2px 2px 4px rgba(255, 255, 255, 0.7);
-}
-
-.about-card.is-green h3::before {
-    background-color: var(--clover-green);
-    box-shadow: inset -2px -2px 4px rgba(0, 0, 0, 0.15), inset 2px 2px 4px rgba(255, 255, 255, 0.7);
-}
-
-.about-card .tag-list li {
-    border: none;
-    border-radius: 999px;
-    padding: 5px 14px;
-    background-color: #ffffff;
-}
-
-.about-card.is-blue .tag-list li {
-    color: #2b6cd0;
-    box-shadow:
-        0 4px 8px rgba(124, 192, 235, 0.2),
-        inset -2px -2px 5px rgba(124, 192, 235, 0.3),
-        inset 2px 2px 5px rgba(255, 255, 255, 0.9);
-}
-.about-card.is-green .tag-list li {
-    color: 276749;
-    box-shadow:
-        0 4px 8px rgba(107, 196, 115, 0.2),
-        inset -2px -2px 5px rgba(107, 196, 115, 0.3),
-        inset 2px 2px 5px rgba(255, 255, 255, 0.9);
-}
-
-/*
-ーーーはっきり枠のぷっくりカードーーー
-
-.about-card {
     border-radius: 24px;
     padding: 26px;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
@@ -472,14 +398,14 @@ section.links {
 }
 
 .about-card.is-blue .tag-list li {
-    background-color: #ffffff;
-    border-: 1.5px solid var(--forget-me-not);
+    background-color: var(--surface);
+    border: 1.5px solid var(--forget-me-not);
     color: #2b6cb0
 }
 
 .about-card.is-green .tag-list li {
-    background-color: #ffffff;
-    border-: 1.5px solid var(--clover-green);
+    background-color: var(--surface);
+    border: 1.5px solid var(--clover-green);
     color: #276749;
 }
 
@@ -504,17 +430,6 @@ section.links {
     border-radius: 999px;
 }
 
-.about-card.is-blue .tag-list li {
-    background-color: var(--forget-me-not-soft);
-    color: #2b6cb0;
-}
-
-.about-card.is-green .tag-list li {
-    background-color: var(--clover-soft);
-    color: #276749;
-}
-
-*/
 
 /* スマホ用の設定 */
 @media (max-width: 640px) {
