@@ -357,30 +357,30 @@ section.links {
 }
 
 .about-card.is-blue {
-    border-color: var(--blue-500);
-    box-shadow: 4px 4px 0 var(--blue-200);
+    border-color: var(--forget-me-not);
+    box-shadow: 4px 4px 0 var(--forget-me-not-soft);
 }
 
 .about-card.is-green {
-    border-color: var(--green-500);
-    box-shadow: 4px 4px 0 var(--green-200);
+    border-color: var(--clover-green);
+    box-shadow: 4px 4px 0 var(--clover-green-soft);
 }
 
 .about-card.is-blue h3::before {
-    background-color: var(--blue-500);
+    background-color: var(--forget-me-not);
 }
 
 .about-card.is-green h3::before {
-    background-color: var(--green-500);
+    background-color: var(--clover-green);
 }
 
 .about-card.is-blue .tag-list li {
-    background-color: var(--blue-200);
+    background-color: var(--forget-me-not-soft);
     color: var(--blue-800);
 }
 
 .about-card.is-green .tag-list li {
-    background-color: var(--green-200);
+    background-color: var(--clover-green-soft);
     color: var(--green-800);
 }
 
