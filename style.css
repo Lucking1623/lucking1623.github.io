@@ -378,8 +378,40 @@ section.links {
     border-radius: 50%;
 }
 
-.about-card.is-blue {
+.about-card p {
+    font-size: o.92rem;
+    color: var(--text-sub);
+    margin-bottom: 16px;
+}
+
+.tag-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tag-list li {
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 999px;
+}
+
+.about-card.is-blue, .about-card.is-blue h3::before {
     background-color: var(--forget-me-not);
+}
+
+.about-card.is-green, .about-card.is-green h3::before {
+    background-color: var(--clover-green)
+}
+
+.about-card.is-blue .tag-list li {
+    background-color: var(--forget-me-not);
+}
+
+.about-card.is-green .tag-list li {
+    background-color: var(--clover-green);
 }
 
 /* スマホ用の設定 */
