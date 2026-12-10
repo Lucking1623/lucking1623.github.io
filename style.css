@@ -576,8 +576,8 @@ section.links {
 }
 
 .window-card.is-green .tag-list li {
-    background-color: var(clover-soft);
-    color: var(clover-green);
+    background-color: var(--clover-soft);
+    color: var(--clover-green);
 }
 
 .works-empty {
