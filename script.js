@@ -25,11 +25,11 @@ const emptyBox = document.getElementById('worksEmpty');
 const resetBtn = document.getElementById('worksReset');
 
 prevBtn.addEventListener("click", () => {
-  viewport.scrollbu({ left: -340, behavior: "smooth" })
+  viewport.scrollby({ left: -340, behavior: "smooth" })
 })
 
 nextBtn.addEventListener("click", () => {
-  viewport.scrollbu({ left: 340, behavior: "smooth" })
+  viewport.scrollby({ left: 340, behavior: "smooth" })
 })
 
 function checkRemainingCards() {
