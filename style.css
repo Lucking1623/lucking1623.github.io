@@ -400,6 +400,28 @@ section.links {
 }
 
 
+/* Worksの設定 */
+.works-carousel {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.carousel-btn {
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border-: 2px solid var(--border);
+    background-color: var(--surface);
+    color: var(--text-main);
+    font-size: 1.1rem;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+
+
 /* スマホ用の設定 */
 @media (max-width: 640px) {
     .hero {
