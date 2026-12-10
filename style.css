@@ -466,7 +466,7 @@ section.links {
     box-shadow: 4px 4px 0 var(--forget-me-not);
 }
 
-.window-card.is-blue {
+.window-card.is-green {
     border-color: var(--clover-green);
     box-shadow: 4px 4px 0 var(--clover-green);
 }
