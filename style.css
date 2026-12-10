@@ -418,9 +418,205 @@ section.links {
     font-size: 1.1rem;
     font-weight: 800;
     cursor: pointer;
+    box-shadow: 2px 2px 0 var(--border);
+    transition: transform 0.1s ease, background-color 0.15s ease;
 }
 
+.carousel-bt:hover {
+    background-color: var(--bg-base);
+    transform: translate(1px, 1px);
+    box-shadow: 1px 1px 0 var(--border);
+}
 
+.works-viewport {
+    flex: 1;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    padding: 4px 4px 12px;
+    scrollbar-width: none;
+}
+.works-viewport::-webkit-scrollbar {
+    display: none;
+}
+
+.works-track {
+    display: flex;
+    gap: 24px;
+}
+
+.window-card {
+    flex: 0 0 82%;
+    max-width: 420px;
+    scroll-snap-align: start;
+    background-color: var(--surface);
+    border: 2px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transoform 0.25s ease, opacity 0.25s ease;
+}
+
+.window-card.isclosing {
+    transform: scale(0.85);
+    opacity: 0;
+}
+
+.window-card.is-blue {
+    border-color: var(--forget-me-not);
+    box-shadow: 4px 4px 0 var(--forget-me-not);
+}
+
+.window-card.is-blue {
+    border-color: var(--clover-green);
+    box-shadow: 4px 4px 0 var(--clover-green);
+}
+
+.window-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 38px;
+    padding-left: 16px;
+    border-bottom: 2px solid var(--border);
+    background-color: var(--bg-base);
+}
+
+.window-card.is-blue .window-bar {
+    border-bottom-color: var(--forget-me-not);
+}
+
+.window-card.is-green .window-bar {
+    border-bottom-color: var(--clover-green);
+}
+
+.window-title {
+    font-size: 0.8rem;
+    font-weight: 800;
+    color: var(--text-sub);
+}
+
+.window-close {
+    width: 44px;
+    height: 100%;
+    border: none;
+    background: transparent;
+    color: var(--text-sub);
+    font-size: 1.25rem;
+    line-height: 1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.15s ease, color 0.15s ease; 
+}
+
+.window-card.is-blue .window-close:hover {
+    background-color: var(--forget-me-not);
+    color: var(--surface);
+}
+
+.window-card.is-green .window-close:hover {
+    background-color: var(--clover-green);
+    color: var(--surface);
+}
+
+.window-body {
+    display: block;
+    text-decoration: none;
+    color: var(--text-main);
+}
+
+.window-thumb {
+    aspect-ratio: 16 / 9;
+    background-color: var(--bg-base);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    border-bottom: 1.5px solid var(--border);
+}
+
+.window-info {
+    padding: 20px;
+}
+
+.window-info h3 {
+    font-size: 1.1rem;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.window-info p {
+    font-size: 0.9rem;
+    color: var(--text-sub);
+    margin-bottom: 16px;
+}
+
+.window-card.is-blue .tag-list li {
+    background-color: var(--forget-me-not-soft);
+    color: var(--forget-me-not);
+}
+
+.window-card.is-green .tag-list li {
+    background-color: var(clover-soft);
+    color: var(clover-green);
+}
+
+.works-empty {
+    text-align: center;
+    background-color: var(--surface);
+    border-: 2px solid var(--forget-me-not);
+    box-shadow: 4px 4px 0 var(--forget-me-not);
+    border-radius: 16px;
+    padding: 40px 20px;
+}
+
+.angry-face {
+    position: relative;
+    display: inline-block;
+    font-size: 2.4rem;
+    font-weight: 900;
+    color: var(--text-main);
+    margin-bottom: 12px;
+    animation: angry-shake 0.4s ease;
+}
+
+.angry-mark {
+    position: absolute;
+    top: -10px;
+    right: -24px;
+    font-size: 1.3rem;
+}
+
+@keyframes angry-shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-6px) rotate(-3deg); }
+    75% { transform: translateX(6px) rotate(3deg); }
+}
+
+.works-empty p {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--text-sub);
+    margin-bottom: 20px;
+}
+
+.reset-btn {
+    padding: 10px 22px;
+    border-radius: 999px;
+    border: 2px solid var(--clover-green);
+    background-color: var(--clover-soft);
+    color: var(--clover-green);
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 3px 3px 0 var(--green-500);
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.reset-btn:hover {
+    transform: translate(1px, 1px);
+    box-shadow: 2px 2px 0 var(--clover-green);
+}
 
 /* スマホ用の設定 */
 @media (max-width: 640px) {
@@ -437,5 +633,17 @@ section.links {
 
     .intro-box {
         text-align: left;
+    }
+
+    .works-carousel {
+        gap: 8px;
+    }
+    .carousel-btn {
+        width: 36px;
+        height: 36px;
+        font-size: 0.95rem;
+    }
+    .window-card {
+        flex: 0 0 92%;
     }
 }
