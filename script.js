@@ -24,12 +24,20 @@ const cards = document.querySelectorAll('.window-card');
 const emptyBox = document.getElementById('worksEmpty');
 const resetBtn = document.getElementById('worksReset');
 
+
+function getScrollStep() {
+  const visibleCard = document.querySelector(".window-card:not([hidden])");
+  if (!visibleCard) return 340;
+  return visibleCard.offsetWidth + 24;
+}
+
+
 prevBtn.addEventListener("click", () => {
-  viewport.scrollBy({ left: -340, behavior: "smooth" })
+  viewport.scrollBy({ left: -getScrollStep(), behavior: "smooth" })
 })
 
 nextBtn.addEventListener("click", () => {
-  viewport.scrollBy({ left: 340, behavior: "smooth" })
+  viewport.scrollBy({ left: get-ScrollStep(), behavior: "smooth" })
 })
 
 function checkRemainingCards() {
