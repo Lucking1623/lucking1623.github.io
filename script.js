@@ -34,7 +34,7 @@ nextBtn.addEventListener("click", () => {
 
 function checkRemainingCards() {
   const visibleCards = document.querySelectorAll(".window-card:not([hidden])")
-  sAllClosed = visibleCards.length === 0;
+  isAllClosed = visibleCards.length === 0;
 
   emptyBox.hidden = !isAllClosed;
   prevBtn.style.visibility = isAllClosed ? "hidden" : "visible"
