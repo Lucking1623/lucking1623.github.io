@@ -25,16 +25,16 @@ const emptyBox = document.getElementById('worksEmpty');
 const resetBtn = document.getElementById('worksReset');
 
 prevBtn.addEventListener("click", () => {
-  viewport.scrollby({ left: -340, behavior: "smooth" })
+  viewport.scrollBy({ left: -340, behavior: "smooth" })
 })
 
 nextBtn.addEventListener("click", () => {
-  viewport.scrollby({ left: 340, behavior: "smooth" })
+  viewport.scrollBy({ left: 340, behavior: "smooth" })
 })
 
 function checkRemainingCards() {
   const visibleCards = document.querySelectorAll(".window-card:not([hidden])")
-  isAllClosed = visibleCards.length === 0;
+  const isAllClosed = visibleCards.length === 0;
 
   emptyBox.hidden = !isAllClosed;
   prevBtn.style.visibility = isAllClosed ? "hidden" : "visible"
