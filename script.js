@@ -37,7 +37,7 @@ prevBtn.addEventListener("click", () => {
 })
 
 nextBtn.addEventListener("click", () => {
-  viewport.scrollBy({ left: get-ScrollStep(), behavior: "smooth" })
+  viewport.scrollBy({ left: getScrollStep(), behavior: "smooth" })
 })
 
 function checkRemainingCards() {
