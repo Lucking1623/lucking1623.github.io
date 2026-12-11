@@ -632,13 +632,112 @@ section.links {
     color: var(--clover-green);
     font-weight: 800;
     cursor: pointer;
-    box-shadow: 3px 3px 0 var(--green-500);
+    box-shadow: 3px 3px 0 var(--clover-green);
     transition: transform 0.1s ease, box-shadow 0.1s ease;
 }
 
 .reset-btn:hover {
     transform: translate(1px, 1px);
     box-shadow: 2px 2px 0 var(--clover-green);
+}
+
+/* リンク一覧のリスト */
+.links-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* リンク1つ分のカード（白背景＋枠線＋4pxずらし影） */
+.link-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 20px;
+    background-color: var(--surface);
+    border: 2px solid var(--border);
+    border-radius: 16px;
+    text-decoration: none;
+    color: var(--text-main);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+/* ブルー系（GitHubなど） */
+.link-item.is-blue {
+    border-color: var(--forget-me-not);
+    box-shadow: 4px 4px 0 var(--forget-me-not);
+}
+
+.link-item.is-blue:hover {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0 var(--forget-me-not);
+}
+
+/* グリーン系（Scratch・音楽など） */
+.link-item.is-green {
+    border-color: var(--clover-green);
+    box-shadow: 4px 4px 0 var(--clover-green);
+}
+
+.link-item.is-green:hover {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0 var(--clover-green);
+}
+
+.link-badge {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.95rem;
+    flex-shrink: 0;
+}
+
+.link-item.is-blue .link-badge {
+    background-color: var(--forget-me-not-soft);
+    color: var(--blue-800);
+}
+
+.link-item.is-green .link-badge {
+    background-color: var(--clover-soft);
+    color: var(--green-800);
+}
+
+.link-text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.link-title {
+    font-weight: 800;
+    font-size: 1rem;
+}
+
+.link-desc {
+    font-size: 0.85rem;
+    color: var(--text-sub);
+}
+
+.link-arrow {
+    color: var(--text-sub);
+    font-size: 1.1rem;
+    font-weight: 800;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.link-item.is-blue:hover .link-arrow {
+    color: var(--forget-me-not);
+    transform: translate(2px, -2px);
+}
+
+.link-item.is-green:hover .link-arrow {
+    color: var(--clover-green);
+    transform: translate(2px, -2px);
 }
 
 /* スマホ用の設定 */
