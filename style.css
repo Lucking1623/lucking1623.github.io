@@ -552,6 +552,13 @@ section.links {
     border-bottom: 1.5px solid var(--border);
 }
 
+.window-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
 .window-info {
     padding: 20px;
 }
