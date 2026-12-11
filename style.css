@@ -432,7 +432,6 @@ section.links {
     flex: 1;
     overflow-x: auto;
     scroll-behavior: smooth;
-    scroll-snap-type: x mandatory;
     padding: 4px 4px 12px;
     scrollbar-width: none;
 }
@@ -448,7 +447,6 @@ section.links {
 .window-card {
     flex: 0 0 82%;
     max-width: 420px;
-    scroll-snap-align: start;
     background-color: var(--surface);
     border: 2px solid var(--border);
     border-radius: 16px;
