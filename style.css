@@ -377,12 +377,12 @@ section.links {
 
 .about-card.is-blue .tag-list li {
     background-color: var(--forget-me-not-soft);
-    color: var(--blue-800);
+    color: var(--forget-me-not);
 }
 
 .about-card.is-green .tag-list li {
     background-color: var(--clover-soft);
-    color: var(--green-800);
+    color: var(--clover-green);
 }
 
 .tag-list {
@@ -412,7 +412,7 @@ section.links {
     width: 44px;
     height: 44px;
     border-radius: 50%;
-    border-: 2px solid var(--border);
+    border: 2px solid var(--border);
     background-color: var(--surface);
     color: var(--text-main);
     font-size: 1.1rem;
@@ -422,7 +422,7 @@ section.links {
     transition: transform 0.1s ease, background-color 0.15s ease;
 }
 
-.carousel-bt:hover {
+.carousel-btn:hover {
     background-color: var(--bg-base);
     transform: translate(1px, 1px);
     box-shadow: 1px 1px 0 var(--border);
@@ -454,7 +454,7 @@ section.links {
     transition: transoform 0.25s ease, opacity 0.25s ease;
 }
 
-.window-card.isclosing {
+.window-card.is-closing {
     transform: scale(0.85);
     opacity: 0;
 }
@@ -588,7 +588,7 @@ section.links {
 .works-empty {
     text-align: center;
     background-color: var(--surface);
-    border-: 2px solid var(--forget-me-not);
+    border: 2px solid var(--forget-me-not);
     box-shadow: 4px 4px 0 var(--forget-me-not);
     border-radius: 16px;
     padding: 40px 20px;
@@ -699,12 +699,12 @@ section.links {
 
 .link-item.is-blue .link-badge {
     background-color: var(--forget-me-not-soft);
-    color: var(--blue-800);
+    color: var(--forget-me-not);
 }
 
 .link-item.is-green .link-badge {
     background-color: var(--clover-soft);
-    color: var(--green-800);
+    color: var(--clover-green);
 }
 
 .link-text {
