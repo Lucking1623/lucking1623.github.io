@@ -8,6 +8,46 @@
         <link rel="icon" type="image/svg+xml" href="img/favicon.svg" />
     </head>
     <body>
+        <div id="clover-loader">
+          <!-- 3枚の幕 -->
+          <div class="wipe-layer layer-bottom-white" id="layer3"></div>
+          <div class="wipe-layer layer-mid-green" id="layer2"></div>
+          <div class="wipe-layer layer-top-white" id="layer1">
+            
+            <!-- 中央の液体クローバー -->
+            <div class="clover-center-wrap" id="cloverCenterWrap">
+              <svg class="clover-liquid-svg" viewBox="0 0 100 100">
+                <defs>
+                  <!-- クローバーの型抜き（clipPath） -->
+                  <clipPath id="cloverClip">
+                    <path d="M50 48 C50 24, 24 8, 14 24 C4 40, 24 50, 48 50 C24 50, 4 60, 14 76 C24 92, 50 76, 50 52 C50 76, 76 92, 86 76 C96 60, 76 50, 52 50 C76 50, 96 40, 86 24 C76 8, 50 24, 50 48 Z"/>
+                    <path d="M50 50 Q52 76 42 93" stroke="#000" stroke-width="6" fill="none" stroke-linecap="round"/>
+                  </clipPath>
+                </defs>
+        
+                <!-- 背景の薄いグレーのクローバー（空の状態） -->
+                <g fill="#e2e8f0">
+                  <path d="M50 48 C50 24, 24 8, 14 24 C4 40, 24 50, 48 50 C24 50, 4 60, 14 76 C24 92, 50 76, 50 52 C50 76, 76 92, 86 76 C96 60, 76 50, 52 50 C76 50, 96 40, 86 24 C76 8, 50 24, 50 48 Z"/>
+                  <path d="M50 50 Q52 76 42 93" stroke="#e2e8f0" stroke-width="6" fill="none" stroke-linecap="round"/>
+                </g>
+        
+                <!-- クローバーの形で切り抜かれた緑の波グループ -->
+                <g clip-path="url(#cloverClip)">
+                  <!-- JSでこのグループのY座標（高さ）を下(100)から上(0)へ動かす -->
+                  <g id="liquidLevel" transform="translate(0, 100)">
+                    <!-- 奥の波（少し薄い緑） -->
+                    <path class="wave-shape-back" fill="#34d399" d="M 0 0 Q 25 -7, 50 0 T 100 0 T 150 0 T 200 0 V 120 H 0 Z" />
+                    <!-- 手前のメインの波（濃いエメラルドグリーン） -->
+                    <path class="wave-shape" fill="#6bc473" d="M 0 0 Q 25 7, 50 0 T 100 0 T 150 0 T 200 0 V 120 H 0 Z" />
+                  </g>
+                </g>
+              </svg>
+        
+              <div class="clover-percent" id="cloverPercent">0%</div>
+            </div>
+        
+          </div>
+        </div>
         <!-- ナビゲーションバー -->
         <header class="navbar">
             <nav class="nav-content" aria-label="メインナビゲーション">
