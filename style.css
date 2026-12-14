@@ -49,6 +49,99 @@ body::before {
         radial-gradient(circle at 56% 36%, rgba(255, 255, 255, 0.2) 0 18px, transparent 19px);
 }
 
+/* ローディング全体のラッパー */
+#clover-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+}
+
+#liquidLevel {
+  transition: transform 0.25s ease-out; /* ここでヌルッと滑らかにする！ */
+}
+
+/* 3層のスライド幕 */
+.wipe-layer {
+  position: absolute;
+  inset: 0;
+  transition: transform 0.75s cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+.layer-top-white {
+  background-color: #ffffff;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+.layer-mid-green {
+  background-color: #6bc473; /* 幕の緑 */
+  z-index: 2;
+}
+
+.layer-bottom-white {
+  background-color: #f8fafc;
+  z-index: 1;
+}
+
+.wipe-layer.slide-out {
+  transform: translateX(-100%);
+}
+
+/* 中央のクローバーコンテナ */
+.clover-center-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+/* 100%になったらフッと消えて真っ白にする */
+.clover-center-wrap.fade-out {
+  opacity: 0;
+  transform: scale(0.95);
+}
+
+.clover-liquid-svg {
+  width: 88px;
+  height: 88px;
+  overflow: visible;
+}
+
+/* 波が横にうねるアニメーション（幅100の周期でループ） */
+.wave-shape {
+  animation: waveFlow 1.4s linear infinite;
+}
+
+/* 奥の少し薄い波（立体感が出る） */
+.wave-shape-back {
+  animation: waveFlow 2.1s linear infinite reverse;
+  opacity: 0.45;
+}
+
+@keyframes waveFlow {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100px);
+  }
+}
+
+/* さりげないパーセント表示（不要なら消してもOK） */
+.clover-percent {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: #64748b;
+}
+
 .navbar {
   position: sticky;
   top: 0;
